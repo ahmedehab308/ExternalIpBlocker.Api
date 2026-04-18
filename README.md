@@ -18,4 +18,4 @@ A professional .NET Web API designed for country-based access control and IP geo
 ## Getting Started
 1. **Clone Repository:**
    ```bash
-   git clone [https://github.com/ahmedehab308/ExternalIpBlocker.Api.git](https://github.com/ahmedehab308/ExternalIpBlocker.Api.git)
+   git clone https://github.com/ahmedehab308/ExternalIpBlocker.Api.git
